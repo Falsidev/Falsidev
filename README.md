@@ -32,6 +32,25 @@
 
 </div>
 
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Falsidev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Falsidev&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=Falsidev&style=for-the-badge&color=2c5364)
+
+</div>
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
